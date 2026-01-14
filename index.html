@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Explore Kozhikode</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Georgia", serif;
+            background-color: #fffaf0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #004d40, #00796b);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #00695c;
+            text-align: center;
+            padding: 12px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            background-image: url("images.jpeg");
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 5px black;
+            font-size: 36px;
+        }
+
+        section {
+            padding: 50px 80px;
+        }
+
+        section h2 {
+            color: #00695c;
+            font-size: 32px;
+            border-bottom: 2px solid #00695c;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .content {
+            margin-top: 20px;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .places {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px;
+            color: #004d40;
+        }
+
+        .card p {
+            margin: 0 15px 20px;
+            font-size: 15px;
+        }
+
+        footer {
+            background-color: #004d40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        footer span {
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Explore Kozhikode</h1>
+    <p>The City of Spices, History & Culture</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#places">Places</a>
+    <a href="#culture">Culture</a>
+    <a href="#food">Cuisine</a>
+</nav>
+
+<div class="banner">
+    Welcome to Calicut
+</div>
+
+<section id="about">
+    <h2>About Kozhikode</h2>
+    <div class="content">
+        Kozhikode, also known as Calicut, is a historic coastal city in Kerala.
+        It was a major trading hub for spices and was famously visited by
+        Vasco da Gama in 1498. Today, Kozhikode blends rich history, serene beaches,
+        lush greenery, and warm hospitality.
+    </div>
+</section>
+
+<section id="places">
+    <h2>Top Attractions</h2>
+    <div class="places">
+        <div class="card">
+            <img src="beach.jpeg" alt="Kozhikode Beach">
+            <h3>Kozhikode Beach</h3>
+            <p>Known for stunning sunsets, old piers, and a vibrant seaside atmosphere.</p>
+        </div>
+
+        <div class="card">
+            <img src="beypore.jpeg" alt="Beypore">
+            <h3>Beypore</h3>
+            <p>Famous for the historic port and traditional wooden ship (Uru) making.</p>
+        </div>
+
+        <div class="card">
+            <img src="kakkayam.jpeg" alt="Kakkayam">
+            <h3>Kakkayam</h3>
+            <p>A peaceful dam site surrounded by forests, hills, and waterfalls.</p>
+        </div>
+    </div>
+</section>
+
+<section id="culture">
+    <h2>Culture & Heritage</h2>
+    <div class="content">
+        Kozhikode has a vibrant cultural heritage shaped by Arab, European,
+        and Indian influences. It is known for art forms like Oppana, Kolkali,
+        and traditional Malabar architecture. The city is also a literary hub of Kerala.
+    </div>
+</section>
+
+<section id="food">
+    <h2>Famous Cuisine</h2>
+    <div class="content">
+        Kozhikode is a paradise for food lovers. Must-try dishes include
+        Malabar Biriyani, Kozhikode Halwa, Pathiri, and seafood delicacies.
+        The flavors reflect centuries of spice trade and cultural fusion.
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Explore Kozhikode | <span>God's Own Country</span></p>
+</footer>
+
+</body>
+</html>
